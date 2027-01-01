@@ -72,11 +72,14 @@ A CodeRush 2025 project that puts community incident reports on an interactive m
 
 ## GitHub activity
 
+<!-- activity:start -->
 In 2026, I made **23 contributions across 10 days**. May was my busiest month with 13.
 
 [![2026 GitHub contributions by month — 23 contributions across 10 days. March 2, April 3, May 13, June 3, December 2.](assets/nexus-footer.svg)](https://github.com/Sameerkumar-design?tab=overview&from=2026-01-01&to=2026-12-31)
 
 [11 public repositories](https://github.com/Sameerkumar-design?tab=repositories) as of 1 January 2027 · [Live contribution calendar](https://github.com/Sameerkumar-design)
+
+<!-- activity:end -->
 
 ## Connect
 

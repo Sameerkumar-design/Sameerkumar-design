@@ -1,0 +1,37 @@
+name: Refresh Nexus activity
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/activity.yml'
+      - '.github/activity.py'
+      - '.github/footer.svg.in'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub activity and render the chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish changed files
+        run: |
+          git add README.md assets/nexus-footer.svg
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Nexus activity snapshot'
+          git push origin HEAD:main
