@@ -84,7 +84,7 @@ def render(today, user):
     _, suffix = tail.split("<!-- activity:end -->")
     block = f"""**{summary}** · [**{repos} public repositories**]({PROFILE}?tab=repositories)
 
-[![Monthly contributions from {period}. {alt}.](assets/nexus-footer.svg?v={version})]({PROFILE}?tab=overview&from={months[0]}&to={today})
+[![Monthly contributions from {period}. {alt}.](https://raw.githubusercontent.com/{USER}/{USER}/main/assets/nexus-footer.svg?v={version})]({PROFILE}?tab=overview&from={months[0]}&to={today})
 
 {period} · Updated daily in UTC · [Live calendar]({PROFILE})"""
     Path("assets/nexus-footer.svg").write_text(chart, encoding="utf-8")
