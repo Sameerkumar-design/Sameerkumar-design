@@ -2,9 +2,9 @@
 
 ![The Developer Nexus — web apps, browser AI and creative code](assets/nexus-banner.svg)
 
-<img align="right" width="23%" src="assets/nexus-core.svg" alt="A holographic globe with three particle orbits">
-
 ## Developer identity
+
+<img align="right" width="23%" src="assets/nexus-core.svg" alt="A holographic globe with three particle orbits">
 
 I build tools for studying and exploring ideas. My [study companion](https://github.com/Sameerkumar-design/AI-Productivity-Companion) pairs a focus timer with flashcards. My [Chrome extension](https://github.com/Sameerkumar-design/The-Adjacent-Possible) looks for connections between what you’re reading and ideas from other fields.
 
@@ -71,6 +71,8 @@ A CodeRush 2025 project that puts community incident reports on an interactive m
 ![Current project objectives — model wing movement with procedural geometry, connect reading material across disciplines, and bring focus sessions and revision into one study space.](assets/nexus-terminal.svg)
 
 ## GitHub activity
+
+In 2026, I made **23 contributions across 10 days**. May was my busiest month with 13.
 
 [![2026 GitHub contributions by month — 23 contributions across 10 days. March 2, April 3, May 13, June 3, December 2.](assets/nexus-footer.svg)](https://github.com/Sameerkumar-design?tab=overview&from=2026-01-01&to=2026-12-31)
 
