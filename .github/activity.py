@@ -1,6 +1,7 @@
 """Render the last twelve calendar months, including the current partial month."""
 import calendar
 import datetime as dt
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -58,11 +59,11 @@ def render(today, user):
         active += count > 0
     repos = user["repositories"]["totalCount"]
     total = sum(totals.values())
-    period = f"{months[0]:%b %Y} – {today:%d %b %Y}"
-    summary = f"{total} contributions · {active} active days"
+    period = f"{months[0]:%b %Y} â€“ {today:%d %b %Y}"
+    summary = f"{total} contributions Â· {active} active days"
     alt = ", ".join(f"{m:%b} {n}" for m, n in totals.items())
     chart = Path(".github/footer.svg.in").read_text(encoding="utf-8")
-    chart = chart.replace("TITLE", f"{period} · {summary}")
+    chart = chart.replace("TITLE", f"{period} Â· {summary}")
     def label(x, y, value, size=21, color="#b2d4ee"):
         return f'<text x="{x}" y="{y}" text-anchor="middle" font-family="monospace" font-size="{size}" fill="{color}">{value}</text>'
 
@@ -77,14 +78,15 @@ def render(today, user):
         chart += label(x, 211-height, n, 21, "#65faff")
     chart += "\n</svg>\n"
     ET.fromstring(chart)
+    version = hashlib.sha256(chart.encode()).hexdigest()[:12]
     md = Path("README.md").read_text(encoding="utf-8")
     prefix, tail = md.split("<!-- activity:start -->")
     _, suffix = tail.split("<!-- activity:end -->")
-    block = f"""**{summary}** · [**{repos} public repositories**]({PROFILE}?tab=repositories)
+    block = f"""**{summary}** Â· [**{repos} public repositories**]({PROFILE}?tab=repositories)
 
-[![Monthly contributions from {period}. {alt}.](assets/nexus-footer.svg)]({PROFILE}?tab=overview&from={months[0]}&to={today})
+[![Monthly contributions from {period}. {alt}.](assets/nexus-footer.svg?v={version})]({PROFILE}?tab=overview&from={months[0]}&to={today})
 
-{period} · Updated daily in UTC · [Live calendar]({PROFILE})"""
+{period} Â· Updated daily in UTC Â· [Live calendar]({PROFILE})"""
     Path("assets/nexus-footer.svg").write_text(chart, encoding="utf-8")
     Path("README.md").write_text(prefix + "<!-- activity:start -->\n" + block +
                                  "\n<!-- activity:end -->" + suffix, encoding="utf-8")
