@@ -73,11 +73,11 @@ A CodeRush 2025 project that puts community incident reports on an interactive m
 ## GitHub activity
 
 <!-- activity:start -->
-**29 contributions Â· 11 active days** Â· [**11 public repositories**](https://github.com/Sameerkumar-design?tab=repositories)
+**30 contributions · 11 active days** · [**11 public repositories**](https://github.com/Sameerkumar-design?tab=repositories)
 
-[![Monthly contributions from Feb 2026 â€“ 01 Jan 2027. Feb 0, Mar 2, Apr 3, May 13, Jun 3, Jul 0, Aug 0, Sep 0, Oct 0, Nov 0, Dec 2, Jan 6.](assets/nexus-footer.svg?v=c340950fe811)](https://github.com/Sameerkumar-design?tab=overview&from=2026-02-01&to=2027-01-01)
+[![Monthly contributions from Feb 2026 – 01 Jan 2027. Feb 0, Mar 2, Apr 3, May 13, Jun 3, Jul 0, Aug 0, Sep 0, Oct 0, Nov 0, Dec 2, Jan 7.](assets/nexus-footer.svg?v=043014fc0ee4)](https://github.com/Sameerkumar-design?tab=overview&from=2026-02-01&to=2027-01-01)
 
-Feb 2026 â€“ 01 Jan 2027 Â· Updated daily in UTC Â· [Live calendar](https://github.com/Sameerkumar-design)
+Feb 2026 – 01 Jan 2027 · Updated daily in UTC · [Live calendar](https://github.com/Sameerkumar-design)
 <!-- activity:end -->
 
 ## Connect
