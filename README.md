@@ -73,12 +73,11 @@ A CodeRush 2025 project that puts community incident reports on an interactive m
 ## GitHub activity
 
 <!-- activity:start -->
-In 2026, I made **23 contributions across 10 days**. May was my busiest month with 13.
+**28 contributions · 11 active days** · [**11 public repositories**](https://github.com/Sameerkumar-design?tab=repositories)
 
-[![2026 GitHub contributions by month — 23 contributions across 10 days. March 2, April 3, May 13, June 3, December 2.](assets/nexus-footer.svg)](https://github.com/Sameerkumar-design?tab=overview&from=2026-01-01&to=2026-12-31)
+[![Monthly contributions from Feb 2026 – 01 Jan 2027. Feb 0, Mar 2, Apr 3, May 13, Jun 3, Jul 0, Aug 0, Sep 0, Oct 0, Nov 0, Dec 2, Jan 5.](assets/nexus-footer.svg)](https://github.com/Sameerkumar-design?tab=overview&from=2026-02-01&to=2027-01-01)
 
-[11 public repositories](https://github.com/Sameerkumar-design?tab=repositories) as of 1 January 2027 · [Live contribution calendar](https://github.com/Sameerkumar-design)
-
+Feb 2026 – 01 Jan 2027 · Updated daily in UTC · [Live calendar](https://github.com/Sameerkumar-design)
 <!-- activity:end -->
 
 ## Connect
